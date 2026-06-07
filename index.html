@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Clove Dental – Your Smile, Our Passion</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="logo">
+        <div class="logo-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="20" height="20">
+            <path d="M12 2C8.5 2 5 5 5 9c0 2.5 1 4.8 2.5 7 1.5 2.2 3 4.2 4.5 6 1.5-1.8 3-3.8 4.5-6C18 13 19 10.5 19 9c0-4-3.5-7-7-7z"/>
+            <circle cx="12" cy="9" r="2.5" fill="#fff" stroke="none"/>
+          </svg>
+        </div>
+        <span>Clove Dental</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#treatments">Treatments</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#locations">Locations</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-right">
+        <div class="nav-phone">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.36 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.09 6.09l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          +91-999-999-9999
+        </div>
+        <button class="btn-primary">Book Appointment</button>
+      </div>
+
+      <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#treatments" onclick="closeMenu()">Treatments</a>
+      <a href="#testimonials" onclick="closeMenu()">Testimonials</a>
+      <a href="#locations" onclick="closeMenu()">Locations</a>
+      <a href="#pricing" onclick="closeMenu()">Pricing</a>
+      <a href="#faq" onclick="closeMenu()">FAQ</a>
+      <a href="#contact" onclick="closeMenu()">Contact</a>
+      <div class="mobile-phone">📞 +91-999-999-9999</div>
+      <button class="btn-primary" style="width:100%;margin-top:8px">Book Appointment</button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        #1 Dental Network in India
+      </div>
+      <h1>Your Smile,<br><span class="accent">Our Passion.</span></h1>
+      <p class="hero-desc">Advanced dental care with safety, precision, and compassion. Experience world-class dentistry with state-of-the-art technology.</p>
+      <div class="hero-ctas">
+        <button class="btn-primary btn-lg">Book Consultation</button>
+        <button class="btn-how">
+          <div class="play-circle">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="white"><path d="M8 5v14l11-7z"/></svg>
+          </div>
+          How we work
+        </button>
+      </div>
+      <div class="social-proof">
+        <div class="proof-avatars">
+          <img src="images/patient4.png" alt="Happy patient"/>
+          <img src="images/patient1.png" alt="Happy patient"/>
+          <img src="images/patient2.png" alt="Happy patient"/>
+        </div>
+        <p>Trusted by <strong>10,000+</strong> happy patients</p>
+      </div>
+    </div>
+    <div class="hero-image-wrap">
+      <div class="hero-img-card">
+        <img src="images/dentist_hero.png" alt="Professional Dentist at Clove Dental" class="hero-img"/>
+        <div class="cert-badge">
+          <div class="cert-check">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <div>
+            <strong>Certified Safe</strong>
+            <span>100% Sterilized Equipment</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TREATMENTS ===== -->
+  <section class="section" id="treatments">
+    <div class="container">
+      <div class="treatments-head">
+        <div>
+          <h2 class="section-title">Types of Root Canal Treatments</h2>
+          <p class="section-sub">We offer specialized root canal treatments tailored to your specific needs, using the latest technology for painless procedures.</p>
+        </div>
+        <a href="#" class="view-all">View all services →</a>
+      </div>
+      <div class="cards-grid">
+
+        <div class="treatment-card">
+          <div class="card-img-wrap">
+            <img src="images/microscope.png" alt="Standard RCT microscope equipment"/>
+          </div>
+          <div class="card-body">
+            <div class="card-icon green">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+            </div>
+            <h3>Standard RCT</h3>
+            <p>Effective treatment for infected pulp using traditional, proven methods ensuring long-term tooth survival.</p>
+            <a href="#" class="learn-more">Learn More →</a>
+          </div>
+        </div>
+
+        <div class="treatment-card">
+          <div class="card-img-wrap">
+            <img src="images/laser_rct.png" alt="Laser RCT dental equipment"/>
+          </div>
+          <div class="card-body">
+            <div class="card-icon green">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            </div>
+            <h3>Laser RCT</h3>
+            <p>Advanced precision with laser technology designed to reduce bacteria and accelerate healing time.</p>
+            <a href="#" class="learn-more">Learn More →</a>
+          </div>
+        </div>
+
+        <div class="treatment-card">
+          <div class="card-img-wrap">
+            <img src="images/equipment1.png" alt="Re-Treatment RCT equipment"/>
+          </div>
+          <div class="card-body">
+            <div class="card-icon green">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2"><path d="M23 4v6h-6"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+            </div>
+            <h3>Re-Treatment RCT</h3>
+            <p>Expert care for previously treated teeth that have not healed properly or have developed new issues.</p>
+            <a href="#" class="learn-more">Learn More →</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="section section-alt" id="testimonials">
+    <div class="container">
+      <div class="center-head">
+        <div class="section-tag">Success Stories</div>
+        <h2 class="section-title">Real Smiles, Real Transformations</h2>
+        <p class="section-sub">See the life-changing results our patients experience every day.</p>
+      </div>
+      <div class="testimonials-grid">
+
+        <div class="testimonial-card">
+          <div class="quote-mark">"</div>
+          <div class="stars">★★★★★</div>
+          <p>"I was terrified of the dentist, but Clove Dental changed everything. The Laser RCT was painless and quick!"</p>
+          <div class="reviewer">
+            <img src="images/patient4.png" alt="Priya Sharma"/>
+            <div>
+              <strong>Priya Sharma</strong>
+              <span>Laser RCT Patient</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="quote-mark">"</div>
+          <div class="stars">★★★★★</div>
+          <p>"The precision and care taken during my implant procedure were outstanding. Highly recommended!"</p>
+          <div class="reviewer">
+            <img src="images/patient2.png" alt="Rahul Verma"/>
+            <div>
+              <strong>Rahul Verma</strong>
+              <span>Implant Patient</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="quote-mark">"</div>
+          <div class="stars">★★★★★</div>
+          <p>"My smile makeover is incredible. The doctors explained every step and made me so comfortable."</p>
+          <div class="reviewer">
+            <img src="images/patient1.png" alt="Anjali Gupta"/>
+            <div>
+              <strong>Anjali Gupta</strong>
+              <span>Cosmetic Dentistry</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== INNOVATION ===== -->
+  <section class="section" id="innovation">
+    <div class="container">
+      <div class="innovation-grid">
+        <div class="innovation-img-wrap">
+          <img src="images/tooth_device.png" alt="Advanced dental technology device"/>
+          <div class="stats-bar">
+            <div class="stat-item">
+              <span class="stat-num">10x</span>
+              <span class="stat-label">Faster</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-num">45min</span>
+              <span class="stat-label">On Time</span>
+            </div>
+          </div>
+        </div>
+        <div class="innovation-text">
+          <div class="section-tag">Technology</div>
+          <h2 class="section-title">Safety, Precision,<br>and Innovation</h2>
+          <p class="section-sub">We employ 4-step sterilization protocols and use AI-assisted diagnostics to ensure 100% precision in every treatment.</p>
+          <div class="features-list">
+            <div class="feature-item">
+              <div class="feat-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <div>
+                <h4>Advanced Sterilization</h4>
+                <p>Hospital-grade 4-step sterilization protocols for every procedure.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feat-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              </div>
+              <div>
+                <h4>3D Imaging Technology</h4>
+                <p>AI-assisted diagnostics for precise treatment planning.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feat-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              </div>
+              <div>
+                <h4>Painless Procedures</h4>
+                <p>State-of-the-art anesthesia techniques for total comfort.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== OUR DOCTORS ===== -->
+  <section class="section section-alt" id="doctors">
+    <div class="container">
+      <div class="center-head">
+        <div class="section-tag">Our Team</div>
+        <h2 class="section-title">Meet Our Expert Doctors</h2>
+        <p class="section-sub">Board-certified dental specialists with decades of combined experience.</p>
+      </div>
+      <div class="doctors-grid">
+        <div class="doctor-card">
+          <div class="doctor-img-wrap">
+            <img src="images/doctor2.png" alt="Dr. Meera Kapoor"/>
+          </div>
+          <div class="doctor-info">
+            <h3>Dr. Meera Kapoor</h3>
+            <span class="doctor-role">Root Canal Specialist</span>
+            <p>12+ years experience in endodontics and laser-assisted procedures.</p>
+          </div>
+        </div>
+        <div class="doctor-card">
+          <div class="doctor-img-wrap">
+            <img src="images/doctor1.png" alt="Dr. Ananya Singh"/>
+          </div>
+          <div class="doctor-info">
+            <h3>Dr. Ananya Singh</h3>
+            <span class="doctor-role">Cosmetic Dentist</span>
+            <p>Specialist in smile makeovers, veneers, and teeth whitening.</p>
+          </div>
+        </div>
+        <div class="doctor-card">
+          <div class="doctor-img-wrap">
+            <img src="images/patient3.png" alt="Dr. Rohan Verma"/>
+          </div>
+          <div class="doctor-info">
+            <h3>Dr. Rohan Verma</h3>
+            <span class="doctor-role">Implant Surgeon</span>
+            <p>Expert in dental implants and full-mouth rehabilitation.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MAP / LOCATIONS ===== -->
+  <section class="section" id="locations">
+    <div class="container">
+      <div class="center-head">
+        <h2 class="section-title">Find Us Across India</h2>
+        <p class="section-sub">Over 500+ Clinics nationwide. Healthcare near you.</p>
+      </div>
+      <div class="map-wrap">
+        <div class="map-sidebar">
+          <div class="sidebar-title">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Clinic Locator
+          </div>
+          <div class="search-bar">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="text" placeholder="Search city or pincode" id="clinicSearch"/>
+          </div>
+          <div class="clinic-list">
+            <div class="clinic-item active" onclick="selectClinic(this)">
+              <div class="clinic-name">Clove Dental – Connaught Place</div>
+              <div class="clinic-addr">N-12, Connaught Place, New Delhi</div>
+            </div>
+            <div class="clinic-item" onclick="selectClinic(this)">
+              <div class="clinic-name">Clove Dental – Indiranagar</div>
+              <div class="clinic-addr">100 Feet Road, Bengaluru</div>
+            </div>
+            <div class="clinic-item" onclick="selectClinic(this)">
+              <div class="clinic-name">Clove Dental – Bandra West</div>
+              <div class="clinic-addr">Turner Road, Mumbai</div>
+            </div>
+            <div class="clinic-item" onclick="selectClinic(this)">
+              <div class="clinic-name">Clove Dental – Jubilee Hills</div>
+              <div class="clinic-addr">Road No. 36, Hyderabad</div>
+            </div>
+          </div>
+        </div>
+        <div class="map-img-wrap">
+          <img src="images/map.png" alt="Clinic locations map across India" class="map-img"/>
+          <div class="map-pin" style="top:42%;left:38%">
+            <div class="pin-dot"></div>
+            <div class="pin-label">New Delhi</div>
+          </div>
+          <div class="map-pin" style="top:65%;left:52%">
+            <div class="pin-dot"></div>
+            <div class="pin-label">Hyderabad</div>
+          </div>
+          <div class="map-pin" style="top:70%;left:28%">
+            <div class="pin-dot"></div>
+            <div class="pin-label">Mumbai</div>
+          </div>
+          <div class="map-pin" style="top:72%;left:55%">
+            <div class="pin-dot"></div>
+            <div class="pin-label">Bengaluru</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRICING ===== -->
+  <section class="section section-alt" id="pricing">
+    <div class="container">
+      <div class="center-head">
+        <h2 class="section-title">Expert Guidance for Healthy Smiles</h2>
+        <p class="section-sub">Transparent pricing for our most popular root canal services.</p>
+      </div>
+      <div class="pricing-table">
+        <div class="pt-header">
+          <span>Treatment</span>
+          <span>Starting From</span>
+        </div>
+        <div class="pt-row">
+          <div class="pt-left">
+            <div class="pt-name">Consultation</div>
+            <div class="pt-desc">Comprehensive dental analysis</div>
+          </div>
+          <div class="pt-price">₹500</div>
+        </div>
+        <div class="pt-row">
+          <div class="pt-left">
+            <div class="pt-name">Standard Root Canal</div>
+            <div class="pt-desc">Full RCT with crown fitting</div>
+          </div>
+          <div class="pt-price">₹4,500</div>
+        </div>
+        <div class="pt-row">
+          <div class="pt-left">
+            <div class="pt-name">Laser Root Canal</div>
+            <div class="pt-desc">Precision laser-assisted procedure</div>
+          </div>
+          <div class="pt-price">₹7,000</div>
+        </div>
+        <div class="pt-row">
+          <div class="pt-left">
+            <div class="pt-name">Crown (Cap)</div>
+            <div class="pt-desc">Ceramic or zirconia crown</div>
+          </div>
+          <div class="pt-price">₹3,500</div>
+        </div>
+      </div>
+      <p class="price-note">*Prices may vary based on complexity and location.</p>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="center-head">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-sub">Everything you need to know before your appointment.</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            Is Root Canal treatment painful?
+            <span class="faq-arrow">▾</span>
+          </button>
+          <div class="faq-answer">
+            <p>Modern root canal treatments are virtually painless. We use advanced local anesthesia to ensure you're comfortable throughout. Most patients say the procedure feels no worse than getting a filling.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            How many visits are required?
+            <span class="faq-arrow">▾</span>
+          </button>
+          <div class="faq-answer">
+            <p>Most treatments are completed in 1–2 visits. With our Laser RCT, many procedures are done in a single appointment, saving you valuable time.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            Do you accept insurance?
+            <span class="faq-arrow">▾</span>
+          </button>
+          <div class="faq-answer">
+            <p>Yes, we work with most major insurance providers. Our billing team will maximize your benefits. Please carry your insurance card on your first visit.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            How long does recovery take?
+            <span class="faq-arrow">▾</span>
+          </button>
+          <div class="faq-answer">
+            <p>Most patients resume normal activities the same day. Mild soreness may last 2–3 days and is managed with over-the-counter pain relievers.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            How do I book an appointment?
+            <span class="faq-arrow">▾</span>
+          </button>
+          <div class="faq-answer">
+            <p>You can book online via our website, call our helpline at +91-999-999-9999, or walk in to any of our 500+ clinics across India.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <div class="logo-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="18" height="18">
+                <path d="M12 2C8.5 2 5 5 5 9c0 2.5 1 4.8 2.5 7 1.5 2.2 3 4.2 4.5 6 1.5-1.8 3-3.8 4.5-6C18 13 19 10.5 19 9c0-4-3.5-7-7-7z"/>
+                <circle cx="12" cy="9" r="2.5" fill="#fff" stroke="none"/>
+              </svg>
+            </div>
+            <span>Clove Dental</span>
+          </div>
+          <p>India's largest dental chain delivering world-class oral healthcare with cutting-edge technology and compassionate care.</p>
+          <div class="social-links">
+            <a href="#" class="social-btn" aria-label="Facebook">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" class="social-btn" aria-label="Instagram">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="#" class="social-btn" aria-label="Twitter">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Our Doctors</a></li>
+            <li><a href="#">Treatments</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Our Services</h4>
+          <ul>
+            <li><a href="#">Root Canal Treatment</a></li>
+            <li><a href="#">Dental Implants</a></li>
+            <li><a href="#">Teeth Whitening</a></li>
+            <li><a href="#">Braces &amp; Aligners</a></li>
+            <li><a href="#">Kids Dentistry</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-contact">
+          <h4>Contact Us</h4>
+          <div class="contact-item">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2" flex-shrink="0"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>48 Abhinav Service Station,<br>23/4 Complex, New Delhi</span>
+          </div>
+          <div class="contact-item">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.36 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.09 6.09l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>+91-999-999-9999</span>
+          </div>
+          <div class="contact-item">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <span>info@clovedental.in</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 Clove Dental. All rights reserved.</p>
+        <p><a href="#">Privacy Policy</a> · <a href="#">Terms of Service</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
